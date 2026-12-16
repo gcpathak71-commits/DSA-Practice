@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0189-rotate-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0326-power-of-three) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0876-middle-of-the-linked-list) |
 ## Design
