@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1480-running-sum-of-1d-array) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -162,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0933-number-of-recent-calls) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
