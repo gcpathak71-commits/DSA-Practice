@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
 ## Array
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1480-running-sum-of-1d-array) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -110,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0876-middle-of-the-linked-list) |
 ## Prefix Sum
 |  |
