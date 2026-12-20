@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0231-power-of-two) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0118-pascals-triangle) |
