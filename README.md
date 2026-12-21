@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0088-merge-sorted-array) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0036-valid-sudoku) |
 | [0169-majority-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0242-valid-anagram) |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
