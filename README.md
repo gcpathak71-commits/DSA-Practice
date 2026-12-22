@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0485-max-consecutive-ones](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1480-running-sum-of-1d-array) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
