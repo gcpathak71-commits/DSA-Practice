@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0189-rotate-array) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0088-merge-sorted-array) |
@@ -180,4 +182,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
