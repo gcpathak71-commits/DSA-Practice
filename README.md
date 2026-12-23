@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0509-fibonacci-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## String
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1480-running-sum-of-1d-array) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
