@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0704-binary-search) |
+| [0977-squares-of-a-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/1480-running-sum-of-1d-array) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0977-squares-of-a-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/gcpathak71-commits/DSA-Placement-Prep/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
 |  |
 | ------- |
